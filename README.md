@@ -12,9 +12,15 @@ Export Options: Download your final travel plan as a CSV for spreadsheets or a f
 🛠️ Tech Stack
 
 Frontend: Streamlit 
+
 Data Handling: Pandas 
+
 PDF Generation: FPDF 
+
 APIs Integrated:
+
 OpenTripMap: For geographical coordinates and point-of-interest data.
+
 OpenWeatherMap: For real-time weather data.
+
 Eventbrite: For local event listings.
