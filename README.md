@@ -4,9 +4,13 @@ WanderAI is an intelligent travel planning application built with Streamlit. It 
 🚀 Features
 
 Smart Itinerary Generation: Automatically distributes points of interest into Morning, Afternoon, and Evening slots across your travel dates.
+
 Weather Forecasts: Provides real-time weather updates for your destination, including temperature, humidity, and wind speed.
+
 Interest-Based Filtering: Tailors suggestions based on categories like Nature, Food, History, Adventure, Nightlife, and Shopping.
+
 Local Event Discovery: Fetches upcoming events happening during your stay via the Eventbrite API.
+
 Export Options: Download your final travel plan as a CSV for spreadsheets or a formatted PDF for easy mobile access.
 
 🛠️ Tech Stack
